@@ -1,0 +1,6 @@
+# GitHub Pages 用。公開リポジトリ shirai-aka/manshitsu-support のルートに、index.md・_layouts/ と一緒に置く。
+# 見た目は _layouts/default.html（満室の色: コンクリート灰の地・こげ茶・からし色。ほかのアプリのページとは別のレイアウト）
+title: 満室
+description: プライバシーポリシー・サポート
+lang: ja
+markdown: kramdown
